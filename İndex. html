@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ev Kontrol</title>
+<style>
+body{font-family:Arial;text-align:center;background:#f2f2f2;padding:20px}
+button{width:90%;padding:25px;font-size:22px;border:none;border-radius:15px;margin:10px;color:white;font-weight:bold}
+.kapat{background:#e74c3c}
+.ac{background:#2ecc71}
+.kutu{background:white;padding:20px;border-radius:15px;margin-top:20px}
+</style>
+</head>
+<body>
+<h1>EV KONTROL</h1>
+<p>Cocugun internetini buradan yonet</p>
+<button class="kapat" onclick="kapat()">INTERNETI KAPAT</button>
+<button class="ac" onclick="ac()">INTERNETI AC</button>
+<div class="kutu">
+<p>Secili Cihaz: Kablolu Bilgisayar</p>
+<p>Sure: 1 Gun</p>
+<p id="durum">Durum: Internet Acik</p>
+</div>
+<script>
+function kapat(){
+document.getElementById('durum').innerText="Durum: Internet Kapali";
+alert("Simdi modem sayfasina gidiyorsun!");
+window.open("http://192.168.1.1","_blank");
+}
+function ac(){
+document.getElementById('durum').innerText="Durum: Internet Acik";
+alert("Modem sayfasindan yasagi kaldir!");
+window.open("http://192.168.1.1","_blank");
+}
+</script>
+</body>
+</html>
